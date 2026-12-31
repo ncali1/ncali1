@@ -30,4 +30,3 @@ Before that I spent two DoD X-Force Fellowships building computer vision for the
 
 - Portfolio: [ncali1.github.io](https://ncali1.github.io)
 - LinkedIn: [nicholas-cali-a422431b1](https://www.linkedin.com/in/nicholas-cali-a422431b1/)
-- Email: nicholascali19@gmail.com
